@@ -80,8 +80,3 @@ Developed collaboratively at [Electroverse](https://www.facebook.com/electrovers
 </p>
 '@
 
-[System.IO.File]::WriteAllText(
-    (Join-Path (Get-Location).Path "README.md"),
-    $readme,
-    (New-Object System.Text.UTF8Encoding($false))
-)
