@@ -78,5 +78,5 @@ Developed collaboratively at [Electroverse](https://www.facebook.com/electrovers
   <strong>Nguyen Minh Thanh</strong><br>
   Electronics & Telecommunications Engineering
 </p>
-'@
+
 
