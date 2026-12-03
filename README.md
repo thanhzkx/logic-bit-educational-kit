@@ -1,7 +1,4 @@
 
-cd D:\logic-bit-educational-kit
-
-$readme = @'
 <h1 align="center">🚀 Logic Bit</h1>
 
 <p align="center">
